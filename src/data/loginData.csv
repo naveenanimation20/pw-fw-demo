@@ -1,0 +1,4 @@
+username,password,expected
+invalid@open.com,wrong123,fail
+,pw123,fail
+pwtestbatch@open.com,,fail

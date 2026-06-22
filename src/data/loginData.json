@@ -1,0 +1,14 @@
+[
+    {
+        "username": "wrong@open.com",
+        "password": "wrong123"
+    },
+    {
+        "username": "nobody@open.com",
+        "password": "nopass"
+    },
+    {
+        "username": "test@test.com",
+        "password": "123"
+    }
+]
