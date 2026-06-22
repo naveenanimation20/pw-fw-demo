@@ -12,7 +12,7 @@ const OAUTH_CONFIG = {
 
 let tokenID: string;
 
-test.beforeEach("POST - get auth token", async ({ request }) => {
+test.beforeEach("POST - get Oauth token", async ({ request }) => {
 
     let response = await request.post(OAUTH_CONFIG.tokenURL, {
         form: {
