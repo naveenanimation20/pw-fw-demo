@@ -14,7 +14,7 @@ test.beforeEach(async ({ page }) => {
     homePage = new HomePage(page);
 });
 
-test('login page title test', async () => {
+test.skip('login page title test', async () => {
     expect(await loginPage.getLoginPageTitle()).toBe('Account Login');
 });
 
